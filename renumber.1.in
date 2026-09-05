@@ -1,4 +1,4 @@
-.TH RENUMBER 1 "2026-09-05" "VERSION_NUMBER"
+.TH RENUMBER 1 "2026-09-05" "%VERSION_NUMBER"
 .\" %NOTE
 .\" After committing changes to this file, run
 .\"   scripts/renew_datestamp.sh <this file>

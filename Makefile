@@ -6,7 +6,7 @@ $(OUTDIR)/renumber.1.gz: $(OUTDIR)/renumber.1
 
 $(OUTDIR)/renumber.1: renumber.1.in renumber.py | $(OUTDIR)
 	sed -e '/%NOTE/,/%ENDNOTE/d' \
-		-e "s/VERSION_NUMBER/renumber $$($(PYTHON) scripts/extract_attr.py __version__ renumber.py)/" \
+		-e "s/%VERSION_NUMBER/renumber $$($(PYTHON) scripts/extract_attr.py __version__ renumber.py)/" \
 		renumber.1.in > $(OUTDIR)/renumber.1
 
 $(OUTDIR):
