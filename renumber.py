@@ -30,7 +30,7 @@ import sys
 from abc import ABC, abstractmethod
 from typing import Any, List, Optional, Sequence, Tuple, Union
 
-__version__ = "0.5.2"
+__version__ = "0.6.0"
 
 TEMPLATE_DOC = """
     SUMMARY OF TEMPLATE STRING SYNTAX
