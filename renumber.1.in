@@ -1,8 +1,9 @@
 .TH RENUMBER 1 "2026-09-05" "%VERSION_NUMBER"
 .\" %NOTE
-.\" After committing changes to this file, run
+.\" Before committing changes to this file, update the above datestamp.
+.\" Running
 .\"   scripts/renew_datestamp.sh <this file>
-.\" to update the above datestamp.
+.\" will do this.
 .\" %ENDNOTE
 .
 .SH NAME
