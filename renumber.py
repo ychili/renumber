@@ -211,7 +211,7 @@ class NullFormatter(Formatter):
         return self.value
 
 
-class ArgFormatter(Formatter):
+class ArgFormatter(Formatter, ABC):
 
     def __init__(self, kind, arg_ind, kwd):
         super().__init__(kind)
